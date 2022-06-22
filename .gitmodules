@@ -5,7 +5,7 @@
 [submodule "ckcode"]
 	path = ckcode
 	url = https://github.com/coursekata/ckcode-runtime
-	branch = *release
+	branch = v0.1.0
 	subdir = r
 [submodule "ckdata"]
 	path = ckdata
