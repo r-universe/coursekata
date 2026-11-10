@@ -2,6 +2,11 @@
 	path = .registry
 	url = https://github.com/coursekata/coursekata.r-universe.dev
 	branch = HEAD
+[submodule "ckdata"]
+	path = ckdata
+	url = https://github.com/coursekata/ckdata
+	branch = *release
+	subdir = r
 [submodule "coursekata"]
 	path = coursekata
 	url = https://github.com/coursekata/coursekata-r
