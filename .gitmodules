@@ -5,7 +5,7 @@
 [submodule "ckdata"]
 	path = ckdata
 	url = https://github.com/coursekata/ckdata
-	branch = v0.1.0
+	branch = v0.2.0
 	subdir = r
 [submodule "coursekata"]
 	path = coursekata
