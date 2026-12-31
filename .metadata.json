@@ -2,5 +2,9 @@
   {
     "package": "ckdata",
     "releasetag": true
+  },
+  {
+    "package": "ckcode",
+    "releasetag": true
   }
 ]

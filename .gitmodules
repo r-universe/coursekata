@@ -2,6 +2,11 @@
 	path = .registry
 	url = https://github.com/coursekata/coursekata.r-universe.dev
 	branch = HEAD
+[submodule "ckcode"]
+	path = ckcode
+	url = https://github.com/coursekata/ckcode-runtime
+	branch = *release
+	subdir = r
 [submodule "ckdata"]
 	path = ckdata
 	url = https://github.com/coursekata/ckdata
@@ -10,3 +15,7 @@
 [submodule "coursekata"]
 	path = coursekata
 	url = https://github.com/coursekata/coursekata-r
+[submodule "testwhat"]
+	path = testwhat
+	url = https://github.com/datacamp/testwhat
+	branch = 56c2445ed813b46ea10b3d7b39bfa0149f9b135d
